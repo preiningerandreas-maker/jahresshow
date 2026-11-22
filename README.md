@@ -6,6 +6,10 @@ Flashback macht aus Fotos und Videos eine Slideshow mit eigener Musik und Texten
 sie als MP4. Gedacht ist es für den Jahresrückblick: Ordner hineinziehen, ein paar Texte
 ergänzen, Video erstellen. Es läuft unter Windows 10 und 11, ohne Python und ohne Internet.
 
+![Flashback: Zeitleiste mit Fotos und Zwischentiteln links, Vorschau in der Mitte, Einstellungen für das gewählte Element rechts](docs/screenshot.png)
+
+*Das Hauptfenster mit Testbildern: links die Zeitleiste, in der Mitte die Vorschau, rechts die Einstellungen.*
+
 Die Oberfläche ist auf Deutsch. Dieser erste Teil der README erklärt, was das Programm kann
 und wie du ein Video machst. Ab „Für Entwickler“ geht es um Einrichtung, Tests und das Bauen
 des Pakets.
